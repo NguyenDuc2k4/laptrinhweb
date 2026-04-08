@@ -1,0 +1,71 @@
+﻿@model SV22T1020076.Models.Partner.Customer
+@{
+    ViewData["Title"] = "Thông tin cá nhân";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-body p-5">
+                    <h3 class="fw-bold mb-4 text-primary-custom">
+                        <i class="fa-solid fa-user"></i> Thông Tin Cá Nhân
+                    </h3>
+
+                    @if (TempData["Success"] != null)
+                    {
+                        <div class="alert alert-success">@TempData["Success"]</div>
+                    }
+                    @if (TempData["Error"] != null)
+                    {
+                        <div class="alert alert-danger">@TempData["Error"]</div>
+                    }
+
+                    <form asp-action="Profile" method="post">
+                        <input type="hidden" asp-for="CustomerID" />
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Họ tên</label>
+                            <input asp-for="CustomerName" class="form-control" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Tên liên hệ</label>
+                            <input asp-for="ContactName" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Email</label>
+                            <input asp-for="Email" type="email" class="form-control" readonly />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Điện thoại</label>
+                            <input asp-for="Phone" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Địa chỉ</label>
+                            <input asp-for="Address" class="form-control" />
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">Tỉnh/Thành</label>
+                            <input asp-for="Province" class="form-control" />
+                        </div>
+
+                        <button type="submit" class="btn btn-primary-custom btn-lg w-100 fw-bold">
+                            Cập nhật thông tin
+                        </button>
+                    </form>
+
+                    <div class="mt-4 text-center">
+                        <a asp-action="ChangePassword" class="btn btn-outline-secondary w-100">
+                            <i class="fa-solid fa-key"></i> Đổi mật khẩu
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,67 @@
+﻿@model dynamic
+@{
+    ViewData["Title"] = "Thanh toán";
+    var cart = ViewBag.CartItems as List<SV22T1020076.Shop.Models.CartItem>;
+    var customer = ViewBag.Customer as SV22T1020076.Models.Partner.Customer;
+    decimal total = ViewBag.TotalValue;
+}
+
+<div class="container py-5">
+    <div class="row">
+        <!-- Thông tin giỏ hàng -->
+        <div class="col-lg-7">
+            <h4 class="fw-bold mb-4"><i class="fa-solid fa-cart-shopping"></i> Thông tin đơn hàng</h4>
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    @foreach (var item in cart)
+                    {
+                        <div class="d-flex mb-3 border-bottom pb-3">
+                            <img src="@(string.IsNullOrEmpty(item.Photo) ? "https://via.placeholder.com/60" : $"/images/products/{item.Photo}")"
+                                 style="width:60px; height:60px; object-fit:cover;" class="me-3 rounded">
+                            <div class="flex-grow-1">
+                                <h6>@item.ProductName</h6>
+                                <small class="text-muted">@item.Quantity x @item.SalePrice.ToString("N0")</small>
+                            </div>
+                            <div class="text-end fw-bold">@item.TotalPrice.ToString("N0")</div>
+                        </div>
+                    }
+                    <div class="d-flex justify-content-between fs-5 fw-bold">
+                        <span>Tổng thanh toán</span>
+                        <span class="text-primary-custom">@total.ToString("N0")</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form nhập địa chỉ -->
+        <div class="col-lg-5">
+            <h4 class="fw-bold mb-4">Thông tin nhận hàng</h4>
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <form asp-action="Checkout" method="post">
+                        <div class="mb-3">
+                            <label class="fw-semibold">Họ tên người nhận</label>
+                            <input type="text" class="form-control" value="@customer?.CustomerName" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label class="fw-semibold">Tỉnh/Thành phố <span class="text-danger">*</span></label>
+                            <input type="text" name="deliveryProvince" class="form-control" value="@customer?.Province" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="fw-semibold">Địa chỉ nhận hàng <span class="text-danger">*</span></label>
+                            <textarea name="deliveryAddress" class="form-control" rows="3" required>@customer?.Address</textarea>
+                        </div>
+                        <div class="mb-4">
+                            <label class="fw-semibold">Ghi chú (tùy chọn)</label>
+                            <textarea name="note" class="form-control" rows="2"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-danger bg-primary-custom btn-lg w-100 fw-bold py-3">
+                            Xác nhận đặt hàng
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,139 @@
+﻿@model SV22T1020076.Models.Catalog.Product
+@{
+    ViewData["Title"] = Model.ProductName;
+    var photos = ViewBag.Photos as List<SV22T1020076.Models.Catalog.ProductPhoto>;
+    var attributes = ViewBag.Attributes as List<SV22T1020076.Models.Catalog.ProductAttribute>;
+}
+
+<div class="bg-white p-4 rounded-3 shadow-sm mb-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index" class="text-decoration-none">Trang chủ</a></li>
+            <li class="breadcrumb-item active" aria-current="page">@Model.ProductName</li>
+        </ol>
+    </nav>
+
+    <div class="row mt-4">
+        <div class="col-md-5 text-center">
+            <img src="@(string.IsNullOrEmpty(Model.Photo) ? "https://via.placeholder.com/500x500?text=No+Image" : $"/images/products/{Model.Photo}")"
+                 class="img-fluid rounded border mb-3"
+                 alt="@Model.ProductName"
+                 style="max-height: 400px; object-fit: contain;">
+
+            @if (photos != null && photos.Any())
+            {
+                <div class="d-flex justify-content-center gap-2 overflow-auto">
+                    @foreach (var p in photos)
+                    {
+                        <img src="/images/products/@p.Photo" class="img-thumbnail" style="width: 80px; height: 80px; cursor: pointer;" />
+                    }
+                </div>
+            }
+        </div>
+
+        <div class="col-md-7">
+            <h3 class="fw-bold mb-3">@Model.ProductName</h3>
+            <div class="bg-light p-3 rounded mb-4">
+                <h2 class="text-primary-custom mb-0 fw-bold">@Model.Price.ToString("N0") @Model.Unit</h2>
+            </div>
+
+            <p class="text-muted"><strong>Mô tả:</strong> @Model.ProductDescription</p>
+
+            @if (attributes != null && attributes.Any())
+            {
+                <div class="mt-4">
+                    <h5 class="fw-semibold">Thông số kỹ thuật:</h5>
+                    <table class="table table-bordered table-sm mt-2">
+                        <tbody>
+                            @foreach (var attr in attributes)
+                            {
+                                <tr>
+                                    <td class="bg-light w-25 fw-semibold">@attr.AttributeName</td>
+                                    <td>@attr.AttributeValue</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+
+            <hr class="my-4" />
+            <div class="d-flex align-items-center gap-3">
+                <div class="input-group" style="width: 130px;">
+                    <button class="btn btn-outline-secondary" type="button" onclick="updateQty(-1)">-</button>
+                    <input id="txtQuantity" type="text" class="form-control text-center" value="1" readonly>
+                    <button class="btn btn-outline-secondary" type="button" onclick="updateQty(1)">+</button>
+                </div>
+
+                <button class="btn btn-outline-danger py-2 px-4" onclick="addToCartDetail(@Model.ProductID)">
+                    <i class="fa-solid fa-cart-plus"></i> Thêm Vào Giỏ Hàng
+                </button>
+
+                <!-- ✅ FIX MUA NGAY -->
+                <button class="btn btn-danger bg-primary-custom border-0 py-2 px-5"
+                        onclick="buyNow(@Model.ProductID)">
+                    Mua Ngay
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Hàm xử lý nút + và -
+        function updateQty(step) {
+            let input = document.getElementById('txtQuantity');
+            let currentVal = parseInt(input.value);
+            let newVal = currentVal + step;
+            if (newVal >= 1) {
+                input.value = newVal;
+            }
+        }
+
+        // Hàm thêm vào giỏ hàng
+        function addToCartDetail(productId) {
+            let quantity = document.getElementById('txtQuantity').value;
+            let formData = new FormData();
+            formData.append("productId", productId);
+            formData.append("quantity", quantity);
+
+            fetch('/Cart/AddToCart', {
+                method: 'POST',
+                body: formData
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.success) {
+                    alert("Đã thêm " + quantity + " sản phẩm vào giỏ hàng!");
+                    let cartBadge = document.querySelector('.fa-cart-shopping + .badge');
+                    if (cartBadge) {
+                        cartBadge.innerText = data.totalItems;
+                    }
+                } else {
+                    alert(data.message || "Lỗi!");
+                }
+            })
+            .catch(err => {
+                console.error("Lỗi mạng:", err);
+                alert("Không thể kết nối đến server!");
+            });
+        }
+
+        // ✅ HÀM MUA NGAY
+        function buyNow(productId) {
+            let quantity = document.getElementById('txtQuantity').value;
+            let formData = new FormData();
+            formData.append("productId", productId);
+            formData.append("quantity", quantity);
+
+            fetch('/Cart/AddToCart', { method: 'POST', body: formData })
+            .then(res => res.json())
+            .then(data => {
+                if (data.success) {
+                    window.location.href = '/Cart/Index';
+                }
+            });
+        }
+    </script>
+}

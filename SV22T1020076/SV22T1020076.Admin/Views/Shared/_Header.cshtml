@@ -1,0 +1,50 @@
+
+@using SV22T1020076.Admin;
+@{
+    // Lấy thông tin người đang đăng nhập
+    var userData = User.GetUserData();
+
+    // Xử lý ảnh đại diện: Nếu không có ảnh thì lấy ảnh mặc định
+    // Lưu ý: Bạn hãy kiểm tra lại thư mục lưu ảnh thực tế của dự án để sửa đoạn $"~/images/employees/{userData.Photo}" cho đúng nhé.
+    string avatar = string.IsNullOrWhiteSpace(userData?.Photo)
+        ? Url.Content("~/lib/adminlte/assets/img/user2-160x160.jpg")
+        : Url.Content($"~/images/employees/{userData?.Photo}");
+}
+
+<nav class="app-header navbar navbar-expand bg-body-secondary">
+    <div class="container-fluid">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" data-lte-toggle="sidebar" href="#" role="button">
+                    <i class="bi bi-list"></i>
+                </a>
+            </li>
+            <li class="nav-item d-none d-md-block"><a href="~/" class="nav-link">Trang chủ</a></li>
+        </ul>
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown user-menu">
+                <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                    <img src="@avatar" class="user-image rounded-circle shadow" alt="User Image" />
+                    <span class="d-none d-md-inline">@(userData?.DisplayName ?? "Lê Nguyễn Đức")</span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-lg dropdown-menu-end">
+                    <li class="user-header text-bg-primary">
+                        <img src="@avatar" class="rounded-circle shadow" alt="User Image" />
+                        <p>
+                            @(userData?.DisplayName ?? userData?.UserName ?? "User")
+                            <small>Tài khoản: @userData?.UserName</small>
+                        </p>
+                    </li>
+                    <li class="user-footer d-flex justify-content-between">
+                        <a href="~/Account/ChangePassword" class="btn btn-default btn-flat">Đổi mật khẩu</a>
+
+                        <form asp-controller="Account" asp-action="Logout" method="post" class="m-0">
+                            @Html.AntiForgeryToken()
+                            <button type="submit" class="btn btn-default btn-flat">Thoát</button>
+                        </form>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>

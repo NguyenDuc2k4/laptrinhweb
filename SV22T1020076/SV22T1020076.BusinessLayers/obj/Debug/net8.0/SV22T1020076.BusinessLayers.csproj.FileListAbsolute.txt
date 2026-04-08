@@ -1,0 +1,56 @@
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.deps.json
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.Models.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.Models.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.AssemblyReference.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.AssemblyInfo.cs
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.CoreCompileInputs.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.CopyComplete
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\refint\SV22T1020076.BusinessLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\ref\SV22T1020076.BusinessLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.deps.json
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.Models.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.Models.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.AssemblyReference.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.AssemblyInfo.cs
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.CoreCompileInputs.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.CopyComplete
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\refint\SV22T1020076.BusinessLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\ref\SV22T1020076.BusinessLayers.dll
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.AssemblyReference.cache
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.AssemblyInfo.cs
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.deps.json
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.BusinessLayers.pdb
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.Models.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\bin\Debug\net8.0\SV22T1020076.Models.pdb
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.AssemblyInfo.cs
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T102.1F10BDC3.Up2Date
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\refint\SV22T1020076.BusinessLayers.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\SV22T1020076.BusinessLayers.pdb
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.BusinessLayers\obj\Debug\net8.0\ref\SV22T1020076.BusinessLayers.dll

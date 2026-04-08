@@ -1,0 +1,29 @@
+@model SV22T1020076.Models.Sales.Order
+@{
+    Layout = null;
+}
+<div class="modal-header text-bg-danger">
+    <strong class="modal-title">
+        Từ chối đơn hàng
+    </strong>
+    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<form asp-action="Reject" asp-route-id="@Model.OrderID" method="post">
+    @Html.AntiForgeryToken()
+    <div class="modal-body">
+        <div class="alert alert-danger d-flex align-items-center mb-0">
+            <i class="bi bi-info-circle me-2"></i>
+            Bạn có chắc chắn muốn từ chối đơn hàng này không?
+        </div>
+    </div>
+
+    <div class="modal-footer">
+        <button type="submit" class="btn btn-danger">
+            <i class="bi bi-x-circle"></i> Từ chối
+        </button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+            Đóng
+        </button>
+    </div>
+</form>

@@ -1,0 +1,88 @@
+@model SV22T1020076.Models.Sales.OrderDetail
+@{
+    Layout = null;
+}
+<div class="modal-header">
+    <strong class="modal-title">
+        Cập nhật chi tiết đơn hàng
+    </strong>
+    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<form asp-action="UpdateCartItem" method="post" class="container-fluid mb-0">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="id" value="@Model.OrderID" />
+    <input type="hidden" name="productId" value="@Model.ProductID" />
+
+    <div class="modal-body pb-0">
+        <div class="row">
+            <div class="col-md-9">
+                <div class="row mb-3 align-items-center">
+                    <label class="col-sm-4 col-form-label fw-semibold">
+                        Mặt hàng
+                    </label>
+                    <div class="col-sm-8">
+                        <input type="text"
+                               class="form-control-plaintext fw-bold"
+                               value="@ViewBag.ProductName"
+                               readonly>
+                    </div>
+                </div>
+                <div class="row mb-3 align-items-center">
+                    <label class="col-sm-4 col-form-label fw-semibold">
+                        Số lượng
+                    </label>
+                    <div class="col-sm-5">
+                        <input type="number"
+                               name="quantity"
+                               class="form-control text-end"
+                               min="1"
+                               value="@Model.Quantity">
+                    </div>
+                </div>
+                <div class="row mb-3 align-items-center">
+                    <label class="col-sm-4 col-form-label fw-semibold">
+                        Đơn giá
+                    </label>
+                    <div class="col-sm-5">
+                        <input type="text"
+                               name="price"
+                               class="form-control text-end money-input"
+                               value="@Model.SalePrice.ToString("N0")">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 text-end">
+                <img src="@(string.IsNullOrEmpty(ViewBag.Photo) ? "/images/products/nophoto.png" : $"/images/products/{ViewBag.Photo}")"
+                     alt="@ViewBag.ProductName"
+                     class="img-thumbnail"
+                     style="max-height:150px">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-footer mt-2">
+        <button type="submit" class="btn btn-primary">
+            Cập nhật
+        </button>
+        <button type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal">
+            Đóng
+        </button>
+    </div>
+</form>
+
+<script>
+    // Initialize autonumeric inside modal dynamically
+    document.querySelectorAll('.money-input').forEach(function (element) {
+        if (!AutoNumeric.getAutoNumericElement(element)) {
+            new AutoNumeric(element, {
+                digitGroupSeparator: '.',
+                decimalCharacter: ',',
+                decimalPlaces: 0,
+                unformatOnSubmit: true
+            });
+        }
+    });
+</script>

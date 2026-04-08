@@ -1,0 +1,72 @@
+@model SV22T1020076.Models.Catalog.ProductPhoto
+@{
+    ViewBag.Title = "Xóa ảnh mặt hàng";
+}
+
+@section PageToolBar {
+    <form asp-action="DeletePhoto" method="post" style="display:inline;">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="id" value="@Model.ProductID" />
+        <input type="hidden" name="photoId" value="@Model.PhotoID" />
+        <button type="submit" class="btn btn-danger">
+            <i class="bi bi-trash me-1"></i> Xác nhận xóa
+        </button>
+    </form>
+    <a href="~/Product/Edit/@Model.ProductID" class="btn btn-secondary ms-1">
+        <i class="bi bi-arrow-left"></i> Quay lại
+    </a>
+}
+
+<div class="row justify-content-center">
+    <div class="col-12">
+        <div class="card card-danger card-outline">
+            <div class="card-header">
+                <h5 class="card-title mb-0 text-danger">
+                    <i class="bi bi-exclamation-triangle me-2"></i>
+                    Xác nhận xóa ảnh
+                </h5>
+            </div>
+
+            <div class="card-body text-center">
+                <div class="alert alert-warning d-inline-block px-4">
+                    <i class="bi bi-info-circle me-2"></i>
+                    Bạn có chắc chắn muốn xóa ảnh này khỏi thư viện ảnh của mặt hàng?
+                </div>
+
+                <div class="mt-4">
+                    <img src="@(string.IsNullOrEmpty(Model.Photo) ? "/images/products/nophoto.png" : "/images/products/" + Model.Photo)"
+                         class="img-thumbnail shadow-sm mb-3"
+                         style="max-height: 300px;" />
+                    
+                    <div class="row justify-content-center mt-3">
+                        <div class="col-md-6">
+                            <table class="table table-bordered text-start">
+                                <tr>
+                                    <th style="width:150px" class="bg-light">Mô tả</th>
+                                    <td>@Model.Description</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-light">Thứ tự hiển thị</th>
+                                    <td>@Model.DisplayOrder</td>
+                                </tr>
+                                <tr>
+                                    <th class="bg-light">Trạng thái</th>
+                                    <td>
+                                        @if (Model.IsHidden)
+                                        {
+                                            <span class="badge bg-secondary">Đang ẩn</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-success">Đang hiển thị</span>
+                                        }
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

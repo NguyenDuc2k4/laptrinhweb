@@ -1,0 +1,50 @@
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.deps.json
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.Models.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.Models.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.AssemblyReference.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.AssemblyInfo.cs
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.CoreCompileInputs.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.CopyComplete
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\refint\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\ref\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.deps.json
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.Models.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.Models.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.AssemblyReference.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.AssemblyInfo.cs
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.CoreCompileInputs.cache
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.CopyComplete
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\refint\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\lab\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\ref\SV22T1020076.DataLayers.dll
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.AssemblyReference.cache
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.AssemblyInfo.cs
+C:\Users\lab\Downloads\SV22T1020076 ( bản views của thầy )\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.deps.json
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.Models.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\bin\Debug\net8.0\SV22T1020076.Models.pdb
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.AssemblyInfo.cs
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T102.8EF5B8AC.Up2Date
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\refint\SV22T1020076.DataLayers.dll
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\SV22T1020076.DataLayers.pdb
+C:\Users\Admin\Downloads\SV22T1020076\SV22T1020076\SV22T1020076.DataLayers\obj\Debug\net8.0\ref\SV22T1020076.DataLayers.dll

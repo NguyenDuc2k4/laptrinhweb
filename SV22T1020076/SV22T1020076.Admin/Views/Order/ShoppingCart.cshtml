@@ -1,0 +1,119 @@
+﻿@using SV22T1020076.Admin
+@model List<SV22T1020076.Models.Sales.OrderDetailViewInfo>
+@{
+    Layout = null;
+    decimal total = 0;
+}
+
+<div class="row">
+    <div class="col-12">
+        <div class="card card-outline card-success">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="bi bi-cart"></i> Danh sách mặt hàng đã chọn</h5>
+            </div>
+            <div class="card-body">
+                <table class="table table-bordered table-hover align-middle">
+                    <thead class="table-success">
+                        <tr>
+                            <th class="text-center">#</th>
+                            <th>Tên hàng</th>
+                            <th class="text-center">ĐVT</th>
+                            <th class="text-center">SL</th>
+                            <th class="text-end">Giá</th>
+                            <th class="text-end">Thành tiền</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.Count == 0)
+                        {
+                            <tr><td colspan="7" class="text-center">Giỏ hàng trống</td></tr>
+                        }
+                        else
+                        {
+                            int i = 1;
+                            foreach (var item in Model)
+                            {
+                                total += item.TotalPrice;
+                                <tr>
+                                    <td class="text-center">@(i++)</td>
+                                    <td>@item.ProductName</td>
+                                    <td class="text-center">@item.Unit</td>
+                                    <td class="text-center">@item.Quantity</td>
+                                    <td class="text-end">@item.SalePrice.ToString("N0")</td>
+                                    <td class="text-end">@item.TotalPrice.ToString("N0")</td>
+                                    <td class="text-center text-nowrap">
+                                        <a href="~/Order/EditCartItemSession?productId=@item.ProductID" class="btn btn-sm btn-info open-modal">
+                                            <i class="bi bi-pencil-square"></i>
+                                        </a>
+                                        <a href="~/Order/RemoveFromCart?id=@item.ProductID" class="btn btn-sm btn-danger" onclick="return removeFromCart(this.href)">
+                                            <i class="bi bi-dash"></i>
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th colspan="5" class="text-end">Tổng cộng:</th>
+                            <th class="text-end text-danger fs-5">@total.ToString("N0")</th>
+                            <th></th>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <div class="text-end">
+                    <a href="~/Order/ClearCartSession" class="btn btn-sm btn-danger mt-2" onclick="return clearCart(this.href)">
+                        <i class="bi bi-trash"></i> Xóa giỏ hàng
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-3">
+    <div class="col-12">
+        <div class="card card-outline card-info">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="bi bi-person"></i> Thông tin khách hàng & nơi giao hàng</h5>
+            </div>
+            <div class="card-body">
+                <form action="~/Order/InitOrder" method="post">
+                    @if (TempData["ErrorMessage"] != null)
+                    {
+                        <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+                    }
+
+                    <div class="row mb-3">
+                        <label class="col-md-2 col-form-label">Khách hàng</label>
+                        <div class="col-md-10">
+                            @Html.DropDownList("customerID", await SelectListHelper.Customers(), new { @class = "form-select" })
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <label class="col-md-2 col-form-label">Tỉnh/thành</label>
+                        <div class="col-md-10">
+                            @Html.DropDownList("deliveryProvince", await SelectListHelper.Provinces(), new { @class = "form-select" })
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <label class="col-md-2 col-form-label">Địa chỉ</label>
+                        <div class="col-md-10">
+                            <textarea class="form-control" name="deliveryAddress" rows="2" placeholder="Nhập địa chỉ giao hàng chi tiết..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="text-end">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bi bi-check-circle"></i> Lập đơn hàng
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

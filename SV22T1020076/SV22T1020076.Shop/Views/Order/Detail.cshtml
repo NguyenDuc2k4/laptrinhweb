@@ -1,0 +1,57 @@
+﻿@model SV22T1020076.Models.Sales.Order
+@{
+    ViewData["Title"] = $"Đơn hàng #{Model.OrderID}";
+    var details = ViewBag.OrderDetails as List<SV22T1020076.Models.Sales.OrderDetailViewInfo>;
+}
+
+<div class="container py-5">
+    <h4 class="fw-bold">Đơn hàng #<span class="text-primary-custom">@Model.OrderID</span></h4>
+    <p class="text-muted">Ngày đặt: @Model.OrderTime.ToString("dd/MM/yyyy HH:mm")</p>
+
+    <div class="card mb-4">
+        <div class="card-body">
+            <h6>
+                Trạng thái:
+                <span class="badge bg-@(Model.Status == SV22T1020076.Models.Sales.OrderStatusEnum.New ? "warning" : Model.Status == SV22T1020076.Models.Sales.OrderStatusEnum.Completed ? "success" : "danger")">
+                    @Model.Status
+                </span>
+            </h6>
+        </div>
+    </div>
+
+    <h5 class="mb-3">Chi tiết sản phẩm</h5>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Sản phẩm</th>
+                <th class="text-end">Đơn giá</th>
+                <th class="text-center">Số lượng</th>
+                <th class="text-end">Thành tiền</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in details)
+            {
+                <tr>
+                    <td>@item.ProductName</td>
+                    <td class="text-end">@item.SalePrice.ToString("N0")</td>
+                    <td class="text-center">@item.Quantity</td>
+                    <td class="text-end fw-bold">@((item.Quantity * item.SalePrice).ToString("N0"))</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a asp-action="History" class="btn btn-outline-secondary me-2">← Quay lại lịch sử</a>
+
+    @if (Model.Status == SV22T1020076.Models.Sales.OrderStatusEnum.New)
+    {
+        <form asp-action="Cancel" method="post" style="display:inline;">
+            <input type="hidden" name="id" value="@Model.OrderID" />
+            <button type="submit" onclick="return confirm('Bạn chắc chắn muốn hủy đơn này?')"
+                    class="btn btn-outline-danger">
+                <i class="fa-solid fa-trash"></i> Hủy đơn hàng
+            </button>
+        </form>
+    }
+</div>

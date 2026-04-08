@@ -1,0 +1,87 @@
+@model SV22T1020076.Models.Catalog.Product
+@{
+    Layout = null;
+    var photos = ViewBag.Photos as List<SV22T1020076.Models.Catalog.ProductPhoto> ?? new List<SV22T1020076.Models.Catalog.ProductPhoto>();
+}
+<div class="row justify-content-center">
+    <div class="col-12">
+        <div class="card card-info card-outline mt-4 border-0 shadow-sm">
+            <div class="card-header bg-white">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <h6 id="photos" class="mb-0 fw-bold">
+                            <i class="bi bi-images me-2 text-info"></i>
+                            Thư viện ảnh
+                        </h6>
+                    </div>
+                    <div class="col text-end">
+                        <a class="btn btn-sm btn-primary shadow-sm" href="~/Product/CreatePhoto/@Model.ProductID">
+                            <i class="bi bi-plus-circle me-1"></i>
+                            Thêm ảnh
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover mb-0 align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width:120px" class="text-center">Ảnh</th>
+                                <th>Mô tả</th>
+                                <th style="width:100px" class="text-center">Thứ tự</th>
+                                <th style="width:110px" class="text-center">Hiển thị</th>
+                                <th style="width:100px" class="text-start">Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (photos.Any())
+                            {
+                                @foreach (var item in photos)
+                                {
+                                    <tr>
+                                        <td class="text-center">
+                                            <img src="@(string.IsNullOrEmpty(item.Photo) ? "/images/products/nophoto.png" : "/images/products/" + item.Photo)"
+                                                 class="img-thumbnail"
+                                                 style="max-height:70px;" />
+                                        </td>
+                                        <td>@item.Description</td>
+                                        <td class="text-center">@item.DisplayOrder</td>
+                                        <td class="text-center">
+                                            @if (item.IsHidden)
+                                            {
+                                                <span class="badge bg-secondary">Ẩn</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-success">Hiện</span>
+                                            }
+                                        </td>
+                                        <td class="text-start text-nowrap">
+                                            <a class="btn btn-xs btn-primary shadow-sm" href="~/Product/EditPhoto/@Model.ProductID?photoId=@item.PhotoID">
+                                                <i class="bi bi-pencil"></i>
+                                            </a>
+                                            <a class="btn btn-xs btn-danger shadow-sm ms-1" href="~/Product/DeletePhoto/@Model.ProductID?photoId=@item.PhotoID" onclick="return confirm('Xác nhận xóa ảnh này?')">
+                                                <i class="bi bi-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="5" class="text-center text-muted py-4">
+                                        <i class="bi bi-image d-block fs-3 mb-2"></i>
+                                        Sản phẩm chưa có ảnh nào
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

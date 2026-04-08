@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\SV22T1020076",
+    "\\SV22T1020076\\SV22T1020076.Admin",
+    "\\SV22T1020076\\SV22T1020076.Admin\\Controllers",
+    "\\SV22T1020076\\SV22T1020076.BusinessLayers",
+    "\\SV22T1020076\\SV22T1020076.DataLayers",
+    "\\SV22T1020076\\SV22T1020076.DataLayers\\Interfaces",
+    "\\SV22T1020076\\SV22T1020076.Models",
+    "\\SV22T1020076\\SV22T1020076.Models\\Catalog"
+  ],
+  "SelectedNode": "\\SV22T1020076\\SV22T1020076.Models\\Catalog\\Category.cs",
+  "PreviewInSolutionExplorer": false
+}

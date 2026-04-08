@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|solutionrelative:sv22t1020076.admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.admin\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|solutionrelative:sv22t1020076.admin\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|solutionrelative:sv22t1020076.admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89AC1EE-2BB6-41FB-ACAE-F8EBB28490D6}|SV22T1020076.BusinessLayers\\SV22T1020076.BusinessLayers.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.businesslayers\\useraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89AC1EE-2BB6-41FB-ACAE-F8EBB28490D6}|SV22T1020076.BusinessLayers\\SV22T1020076.BusinessLayers.csproj|solutionrelative:sv22t1020076.businesslayers\\useraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D1EDA7-5C66-4988-8C7F-FD32A4F4F9C5}|SV22T1020076.Shop\\SV22T1020076.Shop.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.shop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D1EDA7-5C66-4988-8C7F-FD32A4F4F9C5}|SV22T1020076.Shop\\SV22T1020076.Shop.csproj|solutionrelative:sv22t1020076.shop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B289E26E-A505-4E4A-89ED-9D556A9DB411}|SV22T1020076.DataLayers\\SV22T1020076.DataLayers.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.datalayers\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B289E26E-A505-4E4A-89ED-9D556A9DB411}|SV22T1020076.DataLayers\\SV22T1020076.DataLayers.csproj|solutionrelative:sv22t1020076.datalayers\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B289E26E-A505-4E4A-89ED-9D556A9DB411}|SV22T1020076.DataLayers\\SV22T1020076.DataLayers.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.datalayers\\sqlite\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B289E26E-A505-4E4A-89ED-9D556A9DB411}|SV22T1020076.DataLayers\\SV22T1020076.DataLayers.csproj|solutionrelative:sv22t1020076.datalayers\\sqlite\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B289E26E-A505-4E4A-89ED-9D556A9DB411}|SV22T1020076.DataLayers\\SV22T1020076.DataLayers.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.datalayers\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B289E26E-A505-4E4A-89ED-9D556A9DB411}|SV22T1020076.DataLayers\\SV22T1020076.DataLayers.csproj|solutionrelative:sv22t1020076.datalayers\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89AC1EE-2BB6-41FB-ACAE-F8EBB28490D6}|SV22T1020076.BusinessLayers\\SV22T1020076.BusinessLayers.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.businesslayers\\customeraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89AC1EE-2BB6-41FB-ACAE-F8EBB28490D6}|SV22T1020076.BusinessLayers\\SV22T1020076.BusinessLayers.csproj|solutionrelative:sv22t1020076.businesslayers\\customeraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B289E26E-A505-4E4A-89ED-9D556A9DB411}|SV22T1020076.DataLayers\\SV22T1020076.DataLayers.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.datalayers\\sqlite\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B289E26E-A505-4E4A-89ED-9D556A9DB411}|SV22T1020076.DataLayers\\SV22T1020076.DataLayers.csproj|solutionrelative:sv22t1020076.datalayers\\sqlite\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|solutionrelative:sv22t1020076.admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F4625D7-648A-4997-8844-75C706DE8E3F}|SV22T1020076.Admin\\SV22T1020076.Admin.csproj|solutionrelative:sv22t1020076.admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D1EDA7-5C66-4988-8C7F-FD32A4F4F9C5}|SV22T1020076.Shop\\SV22T1020076.Shop.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.shop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D1EDA7-5C66-4988-8C7F-FD32A4F4F9C5}|SV22T1020076.Shop\\SV22T1020076.Shop.csproj|solutionrelative:sv22t1020076.shop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D1EDA7-5C66-4988-8C7F-FD32A4F4F9C5}|SV22T1020076.Shop\\SV22T1020076.Shop.csproj|c:\\users\\admin\\downloads\\sv22t1020076\\sv22t1020076\\sv22t1020076.shop\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D1EDA7-5C66-4988-8C7F-FD32A4F4F9C5}|SV22T1020076.Shop\\SV22T1020076.Shop.csproj|solutionrelative:sv22t1020076.shop\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SV22T1020076.Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SV22T1020076.Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T11:28:36.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "SV22T1020076.Admin\\Views\\Shared\\_Header.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "SV22T1020076.Admin\\Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T10:44:23.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.DataLayers\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.DataLayers\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.DataLayers\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "SV22T1020076.DataLayers\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T03:40:21.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.DataLayers\\SQLite\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.DataLayers\\SQLite\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.DataLayers\\SQLite\\EmployeeRepository.cs",
+              "RelativeToolTip": "SV22T1020076.DataLayers\\SQLite\\EmployeeRepository.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAqwMsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T03:38:37.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserAccountService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.BusinessLayers\\UserAccountService.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.BusinessLayers\\UserAccountService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.BusinessLayers\\UserAccountService.cs",
+              "RelativeToolTip": "SV22T1020076.BusinessLayers\\UserAccountService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvysAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T03:25:27.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SV22T1020076.Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswCwAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:24:59.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Shop\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.Shop\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Shop\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SV22T1020076.Shop\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAcwBAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:25:52.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.DataLayers\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.DataLayers\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.DataLayers\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "SV22T1020076.DataLayers\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T03:16:13.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.DataLayers\\SQLite\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.DataLayers\\SQLite\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.DataLayers\\SQLite\\CustomerRepository.cs",
+              "RelativeToolTip": "SV22T1020076.DataLayers\\SQLite\\CustomerRepository.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAqwK8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T01:58:16.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerAccountService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.BusinessLayers\\CustomerAccountService.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.BusinessLayers\\CustomerAccountService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.BusinessLayers\\CustomerAccountService.cs",
+              "RelativeToolTip": "SV22T1020076.BusinessLayers\\CustomerAccountService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwBoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T01:55:50.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Shop\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.Shop\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Shop\\Controllers\\CartController.cs",
+              "RelativeToolTip": "SV22T1020076.Shop\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAvwEgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:26:06.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Shop\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.Shop\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Shop\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "SV22T1020076.Shop\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:26:12.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SV22T1020076.Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAD4BAAAAAAAAAAAiwF4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:25:33.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "SV22T1020076.Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\SV22T1020076\\SV22T1020076\\SV22T1020076.Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "SV22T1020076.Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAM4BAAAAAAAAAAAiwO4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:25:11.349Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

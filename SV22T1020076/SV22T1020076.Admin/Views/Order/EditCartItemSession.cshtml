@@ -1,0 +1,31 @@
+﻿@model SV22T1020076.Models.Sales.OrderDetailViewInfo
+@{
+    Layout = null;
+}
+<div class="modal-header bg-primary text-white">
+    <h5 class="modal-title">Cập nhật số lượng</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+</div>
+<div class="modal-body">
+    <form action="~/Order/UpdateCartItemSession" method="post" id="frmUpdateCartItem">
+        <input type="hidden" name="productId" value="@Model.ProductID" />
+        <div class="mb-3">
+            <label class="form-label">Tên mặt hàng</label>
+            <input type="text" class="form-control" value="@Model.ProductName" readonly />
+        </div>
+        <div class="row">
+            <div class="col-6 mb-3">
+                <label class="form-label">Giá bán</label>
+                <input type="text" name="salePrice" class="form-control" value="@Model.SalePrice.ToString("0")" />
+            </div>
+            <div class="col-6 mb-3">
+                <label class="form-label">Số lượng</label>
+                <input type="number" name="quantity" class="form-control" value="@Model.Quantity" min="1" />
+            </div>
+        </div>
+    </form>
+</div>
+<div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+    <button type="button" class="btn btn-primary" onclick="submitUpdateCartItem()">Cập nhật</button>
+</div>

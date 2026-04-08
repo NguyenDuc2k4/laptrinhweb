@@ -1,0 +1,57 @@
+@model SV22T1020076.Models.Catalog.ProductAttribute
+@{
+    ViewBag.Title = "Xóa thuộc tính mặt hàng";
+}
+
+@section PageToolBar {
+    <form asp-action="DeleteAttribute" method="post" style="display:inline;">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="id" value="@Model.ProductID" />
+        <input type="hidden" name="attributeId" value="@Model.AttributeID" />
+        <button type="submit" class="btn btn-danger">
+            <i class="bi bi-trash me-1"></i> Xác nhận xóa
+        </button>
+    </form>
+    <a href="~/Product/Edit/@Model.ProductID" class="btn btn-secondary ms-1">
+        <i class="bi bi-arrow-left"></i> Quay lại
+    </a>
+}
+
+<div class="row justify-content-center">
+    <div class="col-12">
+        <div class="card card-danger card-outline">
+            <div class="card-header">
+                <h5 class="card-title mb-0 text-danger">
+                    <i class="bi bi-exclamation-triangle me-2"></i>
+                    Xác nhận xóa thuộc tính
+                </h5>
+            </div>
+
+            <div class="card-body">
+                <div class="alert alert-warning d-flex align-items-center mb-4">
+                    <i class="bi bi-info-circle me-2"></i>
+                    Bạn có chắc chắn muốn xóa thuộc tính sau khỏi mặt hàng này?
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-md-8">
+                        <table class="table table-bordered">
+                            <tr class="table-light">
+                                <th style="width:200px" class="bg-light">Tên thuộc tính</th>
+                                <td><span class="fw-bold text-secondary">@Model.AttributeName</span></td>
+                            </tr>
+                            <tr>
+                                <th class="bg-light">Giá trị</th>
+                                <td>@Model.AttributeValue</td>
+                            </tr>
+                            <tr>
+                                <th class="bg-light">Thứ tự hiển thị</th>
+                                <td>@Model.DisplayOrder</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

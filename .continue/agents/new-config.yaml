@@ -1,0 +1,11 @@
+name: Gemini Config
+version: 1.0.0
+schema: v1
+
+models:
+  - name: gemini-2.5-flash-lite
+    provider: gemini
+    model: gemini-2.5-flash
+    apiKey: "AIzaSyBo7taB6Yor2p7R3HGL3UUhvpBhw8SjNtA"   # ← key mới
+
+defaultModel: gemini-2.5-flash-lite

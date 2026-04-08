@@ -1,0 +1,145 @@
+﻿@{
+    ViewBag.Title = "Lập đơn hàng";
+}
+
+<div class="row">
+    <div class="col-4">
+        <div class="card card-outline card-primary h-100">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="bi bi-search"></i> Lựa chọn hàng cần bán</h5>
+            </div>
+            <div class="card-body">
+                <form id="frmSearch" class="mb-3">
+                    <div class="input-group">
+                        <input class="form-control" id="searchValue" placeholder="Nhập tên mặt hàng cần tìm" autofocus />
+                        <button type="submit" class="btn btn-primary"><i class="bi bi-search"></i></button>
+                    </div>
+                </form>
+
+                <div id="searchResult"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-8" id="shoppingCart">
+    </div>
+</div>
+
+<!-- Khung Modal rỗng -->
+<div class="modal fade" id="dialogModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            doSearch(1);
+            showShoppingCart();
+
+            $('#frmSearch').submit(function (e) {
+                e.preventDefault();
+                doSearch(1);
+            });
+
+            // THÊM ĐOẠN NÀY ĐỂ XỬ LÝ POPUP EDIT
+            $(document).on('click', '.open-modal', function (e) {
+                e.preventDefault();
+                var url = $(this).attr('href');
+
+                $.ajax({
+                    url: url,
+                    type: 'GET',
+                    success: function (res) {
+                        $('#dialogModal .modal-content').html(res);
+                        $('#dialogModal').modal('show');
+                    },
+                    error: function () {
+                        alert("Không tải được dữ liệu!");
+                    }
+                });
+            });
+        });
+
+        // Hàm tải danh sách sản phẩm
+        function doSearch(page) {
+            var searchValue = $('#searchValue').val();
+            $.ajax({
+                url: '/Order/SearchProducts',
+                type: 'GET',
+                data: { searchValue: searchValue, page: page },
+                success: function (res) {
+                    $('#searchResult').html(res);
+                }
+            });
+        }
+
+        // Hàm tải giỏ hàng
+        function showShoppingCart() {
+            $.ajax({
+                url: '/Order/ShoppingCart',
+                type: 'GET',
+                success: function (res) {
+                    $('#shoppingCart').html(res);
+                }
+            });
+        }
+
+        // Hàm thêm vào giỏ
+        function frmAddToCart(form) {
+            $.ajax({
+                url: $(form).attr('action'),
+                type: $(form).attr('method'),
+                data: $(form).serialize(),
+                success: function (res) {
+                    $('#shoppingCart').html(res);
+                }
+            });
+            return false;
+        }
+
+        // Hàm xóa 1 mặt hàng khỏi giỏ (ĐÃ SỬA)
+        function removeFromCart(url) {
+            if (confirm("Bạn có chắc chắn muốn bỏ mặt hàng này khỏi giỏ không?")) {
+                $.ajax({
+                    url: url,
+                    type: 'GET',
+                    success: function (res) {
+                        $('#shoppingCart').html(res);
+                    }
+                });
+            }
+            return false;
+        }
+
+        // Hàm xóa sạch giỏ
+        function clearCart(url) {
+            if (confirm("Bạn có chắc muốn xóa sạch giỏ hàng?")) {
+                $.ajax({
+                    url: url,
+                    type: 'GET',
+                    success: function (res) {
+                        $('#shoppingCart').html(res);
+                    }
+                });
+            }
+            return false;
+        }
+
+        // Hàm cập nhật giỏ hàng từ Popup
+        function submitUpdateCartItem() {
+            var form = $('#frmUpdateCartItem');
+            $.ajax({
+                url: form.attr('action'),
+                type: form.attr('method'),
+                data: form.serialize(),
+                success: function (res) {
+                    $('#shoppingCart').html(res);
+                    $('#dialogModal').modal('hide');
+                }
+            });
+        }
+    </script>
+}

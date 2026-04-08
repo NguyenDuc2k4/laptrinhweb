@@ -1,0 +1,80 @@
+﻿@model SV22T1020076.Models.Common.PagedResult<SV22T1020076.Models.Sales.OrderViewInfo>
+@{
+    ViewData["Title"] = "Lịch sử đơn hàng";
+}
+
+<div class="container py-5">
+    <h3 class="fw-bold mb-4">
+        <i class="fa-solid fa-history text-primary-custom"></i> Lịch sử đơn hàng
+    </h3>
+
+    @if (Model.DataItems != null && Model.DataItems.Any())
+    {
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th style="width: 120px;">Mã đơn</th>
+                        <th>Ngày đặt</th>
+                        <th>Trạng thái</th>
+                        <th class="text-center" style="width: 120px;">Chi tiết</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var order in Model.DataItems)
+                    {
+                        <tr>
+                            <td><strong>#@order.OrderID</strong></td>
+                            <td>@order.OrderTime.ToString("dd/MM/yyyy HH:mm")</td>
+                            <td>
+                                <span class="badge bg-@(order.Status == SV22T1020076.Models.Sales.OrderStatusEnum.Completed ? "success" : order.Status == SV22T1020076.Models.Sales.OrderStatusEnum.Cancelled ? "danger" : "warning")">
+                                    @order.Status
+                                </span>
+                            </td>
+                            <td class="text-center">
+                                <a asp-action="Detail" asp-route-id="@order.OrderID"
+                                   class="btn btn-sm btn-outline-primary">Xem chi tiết</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Phân trang (giữ nguyên như Home/Index) -->
+        @if (Model.PageCount > 1)
+        {
+            <nav class="mt-4">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item @(Model.Page == 1 ? "disabled" : "")">
+                        <a class="page-link" asp-action="History" asp-route-page="@(Model.Page - 1)">Trước</a>
+                    </li>
+                    @for (int i = 1; i <= Model.PageCount; i++)
+                    {
+                        if (i == 1 || i == Model.PageCount || (i >= Model.Page - 2 && i <= Model.Page + 2))
+                        {
+                            <li class="page-item @(i == Model.Page ? "active" : "")">
+                                <a class="page-link" asp-action="History" asp-route-page="@i">@i</a>
+                            </li>
+                        }
+                        else if (i == Model.Page - 3 || i == Model.Page + 3)
+                        {
+                            <li class="page-item disabled"><span class="page-link">...</span></li>
+                        }
+                    }
+                    <li class="page-item @(Model.Page == Model.PageCount ? "disabled" : "")">
+                        <a class="page-link" asp-action="History" asp-route-page="@(Model.Page + 1)">Sau</a>
+                    </li>
+                </ul>
+            </nav>
+        }
+    }
+    else
+    {
+        <div class="text-center py-5">
+            <i class="fa-regular fa-folder-open fs-1 text-muted mb-3"></i>
+            <h5 class="text-muted">Bạn chưa có đơn hàng nào</h5>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-primary-custom mt-3">Mua sắm ngay</a>
+        </div>
+    }
+</div>

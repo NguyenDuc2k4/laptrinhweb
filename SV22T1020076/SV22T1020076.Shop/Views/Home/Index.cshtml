@@ -1,0 +1,151 @@
+﻿@model SV22T1020076.Models.Common.PagedResult<SV22T1020076.Models.Catalog.Product>
+@{
+    ViewData["Title"] = "Trang chủ";
+    var searchInput = ViewBag.SearchInput as SV22T1020076.Models.Catalog.ProductSearchInput;
+    var categories = ViewBag.Categories as List<SV22T1020076.Models.Catalog.Category>;
+}
+
+<div class="row">
+    <div class="col-md-3 mb-4">
+        <div class="card border-0 shadow-sm rounded-3">
+            <div class="card-body">
+                <h5 class="card-title fw-bold mb-3">
+                    <i class="fa-solid fa-filter text-primary-custom"></i> Bộ Lọc
+                </h5>
+
+                <form method="get" action="/Home/Index">
+                    <input type="hidden" name="SearchValue" value="@searchInput?.SearchValue" />
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Theo Danh Mục</label>
+                        <select class="form-select" name="CategoryID">
+                            <option value="0">-- Tất cả danh mục --</option>
+                            @if (categories != null)
+                            {
+                                foreach (var cat in categories)
+                                {
+                                    if (searchInput?.CategoryID == cat.CategoryID)
+                                    {
+                                        <option value="@cat.CategoryID" selected>@cat.CategoryName</option>
+                                    }
+                                    else
+                                    {
+                                        <option value="@cat.CategoryID">@cat.CategoryName</option>
+                                    }
+                                }
+                            }
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Khoảng giá</label>
+                        <div class="d-flex align-items-center mb-2">
+                            <input type="number" class="form-control form-control-sm" name="MinPrice"
+                                   placeholder="TỪ"
+                                   value="@(searchInput?.MinPrice > 0 ? searchInput.MinPrice : "")">
+                            <span class="mx-2">-</span>
+                            <input type="number" class="form-control form-control-sm" name="MaxPrice"
+                                   placeholder="ĐẾN"
+                                   value="@(searchInput?.MaxPrice > 0 ? searchInput.MaxPrice : "")">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Sắp xếp</label>
+                        <select class="form-select form-select-sm" name="SortBy">
+                            <option value="newest" selected="@(searchInput?.SortBy == "newest")">Mới nhất</option>
+                            <option value="price_asc" selected="@(searchInput?.SortBy == "price_asc")">Giá tăng dần</option>
+                            <option value="price_desc" selected="@(searchInput?.SortBy == "price_desc")">Giá giảm dần</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary bg-primary-custom border-0 w-100">
+                        Áp dụng
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-9">
+        @if (Model.DataItems != null && Model.DataItems.Any())
+        {
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+                @foreach (var item in Model.DataItems)
+                {
+                    <div class="col">
+                        <a href="/Product/Detail/@item.ProductID" class="text-decoration-none text-dark">
+                            <div class="card h-100 border-0 shadow-sm product-card">
+                                <img src="@(string.IsNullOrEmpty(item.Photo)
+                                                                                 ? "https://via.placeholder.com/300x300?text=No+Image"
+                                                                                 : $"/images/products/{item.Photo}")"
+                             class="card-img-top"
+                             alt="@item.ProductName"
+                             style="object-fit: cover; aspect-ratio: 1/1;">
+
+                                <div class="card-body p-2 d-flex flex-column">
+                                    <h6 class="card-title text-truncate mb-1"
+                                        title="@item.ProductName">
+                                        @item.ProductName
+                                    </h6>
+
+                                    <div class="mt-auto d-flex justify-content-between align-items-center">
+                                        <span class="text-primary-custom fw-bold fs-6">
+                                            @item.Price.ToString("N0") @item.Unit
+                                        </span>
+
+                                        <!-- ✅ NÚT THÊM NHANH -->
+                                        <button type="button"
+                                                class="btn btn-sm btn-outline-danger rounded-circle"
+                                                onclick="event.preventDefault(); event.stopPropagation(); addToCart(@item.ProductID)"
+                                                title="Thêm ngay vào giỏ">
+                                            <i class="fa-solid fa-cart-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                        }
+            </div>
+
+            @if (Model.PageCount > 1)
+            {
+                <nav class="mt-4">
+                    <ul class="pagination justify-content-center mt-4">
+                        <li class="page-item @(Model.Page == 1 ? "disabled" : "")">
+                            <a class="page-link" href="~/Home/Index?SearchValue=@Model.SearchValue&page=@(Model.Page - 1)">Trước</a>
+                        </li>
+
+                        @for (int i = 1; i <= Model.PageCount; i++)
+                        {
+                            if (i == 1 || i == Model.PageCount || (i >= Model.Page - 2 && i <= Model.Page + 2))
+                            {
+                                <li class="page-item @(i == Model.Page ? "active" : "")">
+                                    <a class="page-link" href="~/Home/Index?SearchValue=@Model.SearchValue&page=@i">@i</a>
+                                </li>
+                            }
+                            else if (i == Model.Page - 3 || i == Model.Page + 3)
+                            {
+                                <li class="page-item disabled">
+                                    <span class="page-link">...</span>
+                                </li>
+                            }
+                        }
+
+                        <li class="page-item @(Model.Page == Model.PageCount ? "disabled" : "")">
+                            <a class="page-link" href="~/Home/Index?SearchValue=@Model.SearchValue&page=@(Model.Page + 1)">Sau</a>
+                        </li>
+                    </ul>
+                </nav>
+            }
+        }
+        else
+        {
+            <div class="text-center py-5">
+                <i class="fa-regular fa-face-frown fs-1 text-muted mb-3"></i>
+                <h5>Không tìm thấy sản phẩm nào!</h5>
+            </div>
+        }
+    </div>
+</div>

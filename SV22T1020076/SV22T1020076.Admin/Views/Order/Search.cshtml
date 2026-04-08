@@ -1,0 +1,92 @@
+﻿@model SV22T1020076.Models.Common.PagedResult<SV22T1020076.Models.Sales.OrderViewInfo>
+@using SV22T1020076.Models.Sales
+
+@{
+    Layout = null;
+}
+<div class="mb-2 text-muted">
+    Tìm thấy <strong>@Model.RowCount</strong> đơn hàng
+</div>
+
+<div class="card">
+    <div class="card-body p-1">
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover mb-0 align-middle">
+                <thead class="table-secondary">
+                    <tr>
+                        <th>Ngày đặt hàng</th>
+                        <th>Tên khách hàng</th>
+                        <th>Điện thoại</th>
+                        <th>Ngày duyệt</th>
+                        <th>Nhân viên xử lý</th>
+                        <th class="text-center" style="width:140px;">Trạng thái</th>
+                        <th class="text-center" style="width:40px"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.DataItems.Count == 0)
+                    {
+                        <tr>
+                            <td colspan="7" class="text-center text-muted">Không tìm thấy đơn hàng nào phù hợp.</td>
+                        </tr>
+                    }
+                    else
+                    {
+                        @foreach (var item in Model.DataItems)
+                        {
+                            <tr>
+                                <td>@item.OrderTime.ToString("dd/MM/yyyy HH:mm")</td>
+                                <td>@item.CustomerName</td>
+                                <td>@item.CustomerPhone</td> @* Đã fix thành CustomerPhone cho khớp với class OrderViewInfo *@
+                                <td>@(item.AcceptTime.HasValue? item.AcceptTime.Value.ToString("dd/MM/yyyy HH:mm") : "")</td>
+                                <td>@item.EmployeeName</td>
+                                <td class="text-center">
+                                    @switch (item.Status)
+                                    {
+                                        case OrderStatusEnum.New:
+                                            <span class="badge bg-warning text-dark">Chờ duyệt</span>
+                                            break;
+                                        case OrderStatusEnum.Accepted:
+                                            <span class="badge bg-info text-dark">Đã duyệt</span>
+                                            break;
+                                        case OrderStatusEnum.Shipping:
+                                            <span class="badge bg-primary">Đang giao</span>
+                                            break;
+                                        case OrderStatusEnum.Completed:
+                                            <span class="badge bg-success">Hoàn tất</span>
+                                            break;
+                                        case OrderStatusEnum.Cancelled:
+                                            <span class="badge bg-danger">Bị hủy</span>
+                                            break;
+                                        case OrderStatusEnum.Rejected:
+                                            <span class="badge bg-secondary">Bị từ chối</span>
+                                            break;
+                                    }
+                                </td>
+                                <td class="text-center text-nowrap">
+                                    <a href="~/Order/Detail/@item.OrderID" class="btn btn-sm btn-primary">
+                                        <i class="bi bi-receipt"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card-footer">
+        <ul class="pagination justify-content-center mb-0">
+            @for (int p = 1; p <= Model.PageCount; p++)
+            {
+                <li class="page-item @(p == Model.Page ? "active" : "")">
+                    <a class="page-link" href="javascript:;"
+                       onclick="paginationSearch(event, document.getElementById('formSearch'), @p)">
+                        @p
+                    </a>
+                </li>
+            }
+        </ul>
+    </div>
+</div>

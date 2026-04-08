@@ -1,0 +1,68 @@
+@model SV22T1020076.Models.Catalog.ProductPhoto
+@{
+    ViewBag.Title ??= "Ảnh mặt hàng";
+}
+@section PageToolBar {
+    <button type="submit" form="formEdit" class="btn btn-primary">
+        <i class="bi bi-save"></i> Lưu dữ liệu
+    </button>
+    <a href="~/Product/Edit/@Model.ProductID" class="btn btn-secondary ms-1">
+        <i class="bi bi-arrow-left"></i> Quay lại
+    </a>
+}
+
+<div class="row justify-content-center">
+    <div class="col-12">
+        <div class="card card-primary card-outline">
+            <div class="card-header">
+                <h5 class="card-title mb-0">
+                    <i class="bi bi-image me-2"></i>
+                    @ViewBag.Title
+                </h5>
+            </div>
+            <div class="card-body">
+                <form id="formEdit" method="post" asp-action="SavePhoto" enctype="multipart/form-data">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="PhotoID" />
+                    <input type="hidden" asp-for="ProductID" />
+                    <input type="hidden" asp-for="Photo" />
+
+                    @if (!ViewData.ModelState.IsValid)
+                    {
+                        <div class="alert alert-danger">
+                            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                            {
+                                <div>@error.ErrorMessage</div>
+                            }
+                        </div>
+                    }
+
+                    <div class="mb-3">
+                        <label class="form-label">Ảnh</label>
+                        <input type="file" name="photo" class="form-control" accept="image/*"
+                               onchange="previewImage(this)" data-img-preview="imgPreview" />
+                        <div class="mt-2">
+                            <img id="imgPreview"
+                                 src="@(string.IsNullOrEmpty(Model?.Photo) ? "/images/products/nophoto.png" : "/images/products/" + Model.Photo)"
+                                 class="img-thumbnail" style="max-height: 160px;" />
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Mô tả ảnh</label>
+                        <input asp-for="Description" type="text" class="form-control" placeholder="Nhập mô tả ảnh" />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Thứ tự hiển thị</label>
+                        <input asp-for="DisplayOrder" type="number" class="form-control" min="1" />
+                    </div>
+                    <div class="mb-3">
+                        <div class="form-check form-switch">
+                            <input asp-for="IsHidden" class="form-check-input" type="checkbox" id="IsHidden" />
+                            <label class="form-check-label" for="IsHidden">Ẩn ảnh</label>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

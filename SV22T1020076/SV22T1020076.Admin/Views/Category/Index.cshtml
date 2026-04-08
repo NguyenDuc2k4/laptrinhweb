@@ -1,0 +1,50 @@
+﻿@model SV22T1020076.Models.Common.PaginationSearchInput
+@{
+    ViewBag.Title = "Quản lý Loại hàng";
+}
+@section PageToolBar {
+    <a href="~/Category/Create" class="btn btn-primary">
+        <i class="bi bi-plus-circle me-1"></i>
+        Bổ sung
+    </a>
+}
+
+<div class="card mb-3">
+    <div class="card-body">
+        <form id="formSearch"
+              method="get"
+              action="@Url.Action("Search", "Category")"
+              data-target="searchResult"
+              onsubmit="paginationSearch(event, this, 1)">
+
+            <input type="hidden" name="PageSize" value="@Model.PageSize" />
+
+            <div class="input-group">
+                <input type="text"
+                       name="searchValue"
+                       class="form-control"
+                       value="@Model.SearchValue"
+                       placeholder="Tên loại hàng..." autofocus />
+                <button type="submit" class="btn btn-info d-flex align-items-center">
+                    <i class="bi bi-search me-1"></i>
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="searchResult"></div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var form = document.getElementById("formSearch");
+            if (form) {
+                var isFirstTime = @(Model.IsFirstTime.ToString().ToLower());
+                if (!isFirstTime) {
+                    paginationSearch(null, form, @Model.Page);
+                }
+            }
+        });
+    </script>
+}

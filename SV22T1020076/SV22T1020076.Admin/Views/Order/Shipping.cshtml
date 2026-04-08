@@ -1,0 +1,36 @@
+@model SV22T1020076.Models.Sales.Order
+@{
+    Layout = null;
+    var shippers = ViewBag.Shippers as List<SelectListItem> ?? new List<SelectListItem>();
+}
+<div class="modal-header text-bg-info">
+    <strong class="modal-title">
+        Chọn người giao hàng
+    </strong>
+    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<form asp-action="Shipping" asp-route-id="@Model.OrderID" method="post">
+    @Html.AntiForgeryToken()
+    <div class="modal-body">
+        <div class="row">
+            <div class="col-12">
+                <label class="form-label">Người giao hàng</label>
+                <select name="shipperID" class="form-select" asp-items="shippers">
+                    <option value="0">-- Chọn người giao hàng --</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-footer">
+        <button type="submit" class="btn btn-primary">
+            <i class="bi bi-bicycle"></i> Giao hàng
+        </button>
+        <button type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal">
+            Đóng
+        </button>
+    </div>
+</form>
